@@ -79,7 +79,7 @@ const About: React.FC<AboutProps> = ({ config }) => {
                       className="text-xs font-mono uppercase text-cyan-700 dark:text-cyan-300 tracking-wider mb-1 group-hover:text-cyan-700 dark:group-hover:text-cyan-1300 transition-colors">
                     Destroy this website!!
                   </h3>
-                  <p className="text-sm text-gray-600 dark:text-gray-300">Using SpritFusion Arcade Style Shooting Game with our Website embeded.</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-300">Destroy my Website using SpritFusion Shooting Sim.</p>
                 </div>
                 <div className="text-cyan-500 group-hover:translate-x-1 transition-transform">
                   <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m9 18 6-6-6-6"/></svg>
