@@ -67,7 +67,7 @@ const About: React.FC<AboutProps> = ({ config }) => {
               </div>
             </a>
           </span>
-          <span className="grid grid-cols-1 md:grid-cols-2 gap-6">>
+          <span className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <a 
             href="https://destroy.spritefusion.com/?from=badge&url=www.kushaladhikari.tech" 
             target="_blank" 
@@ -87,7 +87,7 @@ const About: React.FC<AboutProps> = ({ config }) => {
               </div>
         </a>
         </span>
-
+        </div>
       </div>
     </section>
   );
