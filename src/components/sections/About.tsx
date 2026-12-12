@@ -49,6 +49,7 @@ const About: React.FC<AboutProps> = ({ config }) => {
             // GAMES
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <span>
             <a
               href="/typer"
               className="p-4 rounded-lg bg-white dark:bg-[#0b0f19]/60 border border-gray-200 dark:border-gray-800/60 hover:border-cyan-500 dark:hover:border-cyan-400 transition-all duration-300 group"
@@ -67,7 +68,26 @@ const About: React.FC<AboutProps> = ({ config }) => {
               </div>
             </a>
           </div>
+          </span>
+          <span>
+          <div>
+          <a href="https://destroy.spritefusion.com/?from=badge&url=www.kushaladhikari.tech" target="_blank" className="p-4 rounded-lg bg-white dark:bg-[#0b0f19]/60 border border-gray-200 dark:border-gray-800/60 hover:border-cyan-500 dark:hover:border-cyan-400 transition-all duration-300 group"
+            >
+              <div className="flex items-center justify-between">
+                <div>
+                  <h3 
+                      className="text-xs font-mono uppercase text-cyan-700 dark:text-cyan-300 tracking-wider mb-1 group-hover:text-cyan-700 dark:group-hover:text-cyan-1300 transition-colors">
+                    Destroy this website!!
+                  </h3>
+                  <p className="text-sm text-gray-600 dark:text-gray-300">Destroy this website!! Arcade Style Shooting Game.</p>
+                </div>
+                <div className="text-cyan-500 group-hover:translate-x-1 transition-transform">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                </div>
+              </div>
+        </a>
         </div>
+          </span>
 
       </div>
     </section>
