@@ -59,7 +59,7 @@ const Navbar: React.FC<NavbarProps> = ({ config }) => {
           ))}
         </nav>
         <nav className="hidden sm:flex items-center gap-6 sm:gap-8 font-mono text-xs text-gray-500 dark:text-gray-400">
-        <a href="https://destroy.spritefusion.com/?from=badge&url=kushaladhikari.tech" target="_blank">
+        <a href="https://destroy.spritefusion.com/?from=badge&url=www.kushaladhikari.tech" target="_blank">
           <button>Destroy this website</button>
         </a>
         </nav>
